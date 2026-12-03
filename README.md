@@ -2,7 +2,7 @@
 
 I'm Antonello Fratepietro, an AI Cloud Engineer and Architect interested mostly in LLM inference, HPC, Agentic AI and Cloud.
 
-My open-source projects include [Cognitora inference](https://github.com/antonellof/cognitora-inference) (KV-aware orchestration above vLLM, SGLang, TensorRT-LLM and llama.cpp, on bare metal, Kubernetes or cloud), [Frink](https://github.com/antonellof/frink) (a pure-Rust GGUF engine, checked against llama.cpp on 100 architectures) and [GPUlayer](https://www.gpulayer.dev/) (runs PyTorch workloads on any GPU you can reach, from a laptop to cloud VMs created per job).
+My open-source projects include [Cognitora inference](https://github.com/antonellof/cognitora-inference) (KV-aware orchestration above vLLM, SGLang, TensorRT-LLM and llama.cpp, on bare metal, Kubernetes or cloud), [Frink](https://github.com/antonellof/frink) (a pure-Rust GGUF engine, checked against llama.cpp on 100 architectures), [GPUlayer](https://www.gpulayer.dev/) (runs PyTorch workloads on any GPU you can reach, from a laptop to cloud VMs created per job), [Saetta](https://github.com/antonellof/saetta) (an LLM inference engine for Apple Silicon in C and hand-written Metal that serves local coding models behind OpenAI and Anthropic-compatible APIs) and [MARS](https://github.com/antonellof/MARS) (GPU-resident memory for real-time embodied AI).
 
 ## Certifications:
 
