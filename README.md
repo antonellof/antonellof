@@ -2,7 +2,7 @@
 
 I'm Antonello Fratepietro, an AI Cloud Engineer and Architect interested mostly in LLM inference, HPC, Agentic AI and Cloud.
 
-My open-source projects include [Cognitora inference](https://github.com/antonellof/cognitora-inference) (KV-aware orchestration above vLLM, SGLang, TensorRT-LLM and llama.cpp, on bare metal, Kubernetes or cloud), [Frink](https://github.com/antonellof/frink) (a pure-Rust GGUF engine, checked against llama.cpp on 100 architectures) and [GPUlayer](https://www.gpulayer.dev/) (runs PyTorch workloads on any GPU you can reach, from a laptop to cloud VMs created per job). On the HPC side I build scientific codes from source with Spack across GCC, AMD AOCC/AOCL and Intel oneAPI/MKL, check the node with STREAM and HPL, and run them with MPI: [puglia-wind](https://github.com/antonellof/puglia-wind) models the wind over Puglia's ridges with OpenFOAM.
+My open-source projects include [Cognitora inference](https://github.com/antonellof/cognitora-inference) (KV-aware orchestration above vLLM, SGLang, TensorRT-LLM and llama.cpp, on bare metal, Kubernetes or cloud), [Frink](https://github.com/antonellof/frink) (a pure-Rust GGUF engine, checked against llama.cpp on 100 architectures) and [GPUlayer](https://www.gpulayer.dev/) (runs PyTorch workloads on any GPU you can reach, from a laptop to cloud VMs created per job).
 
 ## Certifications:
 
