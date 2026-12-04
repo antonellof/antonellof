@@ -4,6 +4,10 @@ I'm Antonello Fratepietro. I build open-source systems that run large language m
 
 My open-source projects include [Cognitora inference](https://github.com/antonellof/cognitora-inference) (KV-aware orchestration above vLLM, SGLang, TensorRT-LLM and llama.cpp, on bare metal, Kubernetes or cloud), [Frink](https://github.com/antonellof/frink) (a pure-Rust GGUF engine, checked against llama.cpp on 100 architectures), [GGUFC](https://github.com/antonellof/ggufc) (an ahead-of-time compiler from a GGUF model to self-contained C99, with no runtime and no malloc, that boots as an arm64 kernel), [GPUlayer](https://www.gpulayer.dev/) (runs PyTorch workloads on any GPU you can reach, from a laptop to cloud VMs created per job), [Saetta](https://github.com/antonellof/saetta) (an LLM inference engine for Apple Silicon in C and hand-written Metal that serves local coding models behind OpenAI and Anthropic-compatible APIs) and [MARS](https://github.com/antonellof/MARS) (GPU-resident memory for real-time embodied AI).
 
+🌐 [fratepietro.com](https://www.fratepietro.com) · [antonello.dev](https://www.antonello.dev) · ☁️ [Hack the Cloud on X](https://x.com/hack_the_cloud) · 🏅 [Credly](https://www.credly.com/users/antonello-fratepietro/badges#credly) · [Databricks credentials](https://credentials.databricks.com/profile/antonellofratepietro/wallet)
+
+🕹️ Learned to code on a Commodore, and I've basically been hitting RUN ever since.
+
 ## Certifications:
 
 **AMD** · [ROCm Certified Associate](https://www.credly.com/badges/8ee4b15f-9175-4ec6-bebb-b58ab8f7cc0c)<br>
@@ -53,16 +57,3 @@ My open-source projects include [Cognitora inference](https://github.com/antonel
 - **[Rondine](https://github.com/antonellof/rondine)** 🐦 - Hardware-aware local LLM launcher. Detects the machine, picks a model that fits, and applies tuned configs for Mac, NVIDIA GPUs and DGX Spark instead of leaving you to do flag archaeology. Write-up: *[Rondine: hardware-aware local LLM serving](https://www.fratepietro.com/2026/rondine-hardware-aware-local-llm-launcher/)*.
 
 - **[MARS](https://github.com/antonellof/MARS)** - GPU-resident multimodal memory substrate for real-time embodied AI. Episode-scoped retrieval as a CUDA kernel-level primitive: 197 µs p99 at N=1M with perfect cross-modal `hit@15`, 33× faster than FAISS-Flat-GPU on the same hardware. Companion paper: *[MARS: Episode-Scoped GPU Retrieval for Real-Time Embodied AI](https://www.fratepietro.com/papers/MARS/main.pdf)*.
-
-## Connect:
-
-- **Website:** [fratepietro.com](https://www.fratepietro.com) [antonello.dev](https://www.antonello.dev)
-- **GitHub:** [@antonellof](https://github.com/antonellof)
-- **Credly:** [My Certifications](https://www.credly.com/users/antonello-fratepietro/badges#credly)
-- **Databricks:** [My Credentials](https://credentials.databricks.com/profile/antonellofratepietro/wallet)
-- **X.com:** [☁️ Hack the Cloud](https://x.com/hack_the_cloud)
-
-🕹️ Learned to code on a Commodore, and I've basically been hitting RUN ever since.
-
-
-
