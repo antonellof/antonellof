@@ -4,7 +4,7 @@ I'm Antonello Fratepietro. I build open-source systems that run large language m
 
 My open-source projects include [Cognitora inference](https://github.com/antonellof/cognitora-inference) (KV-aware orchestration above vLLM, SGLang, TensorRT-LLM and llama.cpp, on bare metal, Kubernetes or cloud), [Frink](https://github.com/antonellof/frink) (a pure-Rust GGUF engine, checked against llama.cpp on 100 architectures), [GGUFC](https://github.com/antonellof/ggufc) (an ahead-of-time compiler from a GGUF model to self-contained C99, with no runtime and no malloc, that boots as an arm64 kernel), [GPUlayer](https://www.gpulayer.dev/) (runs PyTorch workloads on any GPU you can reach, from a laptop to cloud VMs created per job), [Saetta](https://github.com/antonellof/saetta) (an LLM inference engine for Apple Silicon in C and hand-written Metal that serves local coding models behind OpenAI and Anthropic-compatible APIs) and [MARS](https://github.com/antonellof/MARS) (GPU-resident memory for real-time embodied AI).
 
-🌐 [fratepietro.com](https://www.fratepietro.com) · [antonello.dev](https://www.antonello.dev) · ☁️ [Hack the Cloud on X](https://x.com/hack_the_cloud) · 🏅 [Credly](https://www.credly.com/users/antonello-fratepietro/badges#credly) · [Databricks credentials](https://credentials.databricks.com/profile/antonellofratepietro/wallet)
+🌐 [fratepietro.com](https://www.fratepietro.com) · [antonello.dev](https://www.antonello.dev) · ☁️ [Hack the Cloud on X](https://x.com/hack_the_cloud)
 
 🕹️ Learned to code on a Commodore, and I've basically been hitting RUN ever since.
 
